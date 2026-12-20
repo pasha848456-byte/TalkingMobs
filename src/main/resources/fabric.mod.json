@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "talkingmobs",
+  "version": "${version}",
+  "name": "Talking Mobs",
+  "description": "Мобы Minecraft разговаривают с игроком на русском языке.",
+  "authors": ["TalkingMobs Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.talkingmobs.TalkingMobs"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
